@@ -1,0 +1,11 @@
+blue_player,red_player,blue_length,red_length,probability_blue,winner
+why not?,Fiona so fearless,8,17,0.32,Red
+Oh I see now that's my name :),Dave,31,4,0.8857142857142857,Blue
+Oh I see now that's my name :),Heroic Hugo,31,11,0.7380952380952381,Blue
+Champion,Fiona so fearless,8,17,0.32,Red
+Oh I see now that's my name :),Fiona so fearless,31,17,0.6458333333333334,Red
+The ugly,Dave,8,4,0.6666666666666666,Blue
+The player with the long name,Clumsy Clara,29,12,0.7073170731707317,Blue
+The bad,Eliza,7,5,0.5833333333333334,Blue
+The good,Heroic Hugo,8,11,0.42105263157894735,Red
+The ugly,Heroic Hugo,8,11,0.42105263157894735,Blue
